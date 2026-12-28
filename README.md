@@ -217,7 +217,7 @@ Assets are charged and saved page by page, so everything collected before a stop
 
 - **Public data only**: data visible to any visitor of stock.adobe.com, no login, no cookies, no API key.
 - **No licensed content**: no stock file is downloaded; only public metadata and preview links.
-- **Rate limiting**: one browser session at a time with modest request rates and back-off.
+- **Rate limiting**: a bounded number of requests at a time, with a growing pause before every retry.
 - **Data protection**: contributor names are the public credits Adobe Stock shows; no other personal information is collected.
 - **Commercial use**: suitable for market research, keyword research and catalogue analysis.
 - No affiliation with or endorsement by Adobe is implied.
